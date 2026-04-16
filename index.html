@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srivenurajulu G | Aspiring Product Manager</title>
+    <meta name="description"
+        content="Portfolio of Srivenurajulu G — Aspiring Product Manager, Technical Support Engineer II at Zuora, NextLeap PM Fellow. Transitioning from SaaS support to building AI-driven products.">
+    <meta name="keywords" content="Product Manager, SaaS, FinTech, AI, Portfolio, Srivenurajulu">
+    <meta name="author" content="Srivenurajulu G">
+    <meta property="og:title" content="Srivenurajulu G | Aspiring Product Manager">
+    <meta property="og:description"
+        content="Customer-obsessed technical professional transitioning into Product Management, building AI-driven products and data-backed solutions.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav" id="main-nav">
+        <div class="nav-container">
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link cta-link">Let's Connect</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-glow hero-glow-3"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge glass-card-micro">
+                    <span class="badge-dot"></span>
+                    Open to Product Management Opportunities
+                </div>
+                <h1 class="hero-title">
+                    <span class="line line-1">Hi, I'm</span>
+                    <span class="line line-2 gradient-text">Srivenurajulu G</span>
+                </h1>
+                <p class="hero-subtitle">Aspiring Product Manager</p>
+                <p class="hero-desc">Customer-obsessed technical professional with <strong>3.5+ years</strong> in SaaS,
+                    FinTech and B2B environments, now transitioning into Product Management.
+                    Skilled at identifying recurring user pain points, synthesizing feedback into actionable insights,
+                    and collaborating cross-functionally with engineering, product and design teams.
+                    Which brings a rare combination of technical depth, user empathy, and structured product thinking
+                    with hands-on experience building prototypes, conducting user research, crafting detailed PRDs, and
+                    driving feature prioritization to deliver scalable, user-focused solutions.</p>
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get in Touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item glass-card-micro">
+                        <span class="stat-number">3.5+</span>
+                        <span class="stat-label">YOE in Tech Support</span>
+                    </div>
+                    <div class="stat-item glass-card-micro">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">PM Projects</span>
+                    </div>
+                    <div class="stat-item glass-card-micro">
+                        <span class="stat-number">B2B</span>
+                        <span class="stat-label">SaaS & FinTech</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-ring">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-frame glass-card">
+                        <div class="avatar-inner">
+                            <svg class="avatar-icon" viewBox="0 0 120 120" fill="none">
+                                <circle cx="60" cy="45" r="22" fill="url(#avatarGrad)" />
+                                <ellipse cx="60" cy="95" rx="35" ry="22" fill="url(#avatarGrad)" />
+                                <defs>
+                                    <linearGradient id="avatarGrad" x1="0" y1="0" x2="120" y2="120">
+                                        <stop offset="0%" stop-color="#F5C518" />
+                                        <stop offset="100%" stop-color="#D4A017" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="orbit-ring">
+                        <div class="orbit-dot orbit-dot-1"></div>
+                        <div class="orbit-dot orbit-dot-2"></div>
+                        <div class="orbit-dot orbit-dot-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">Who I Am</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card reveal-up">
+                    <div class="about-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>The Transition</h3>
+                    <p>Moving from Technical Support at Zuora to Product Management — blending deep customer empathy
+                        with technical fluency to build products people actually need.</p>
+                </div>
+                <div class="about-card glass-card reveal-up" style="--delay: 0.1s">
+                    <div class="about-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4" />
+                            <path d="M12 8h.01" />
+                        </svg>
+                    </div>
+                    <h3>Customer Obsession</h3>
+                    <p>3.5+ years of directly engaging with B2B SaaS clients, resolving complex billing queries, and
+                        translating pain points into product opportunities in FinTech environments.</p>
+                </div>
+                <div class="about-card glass-card reveal-up" style="--delay: 0.2s">
+                    <div class="about-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v4" />
+                            <path d="M12 18v4" />
+                            <path d="M4.93 4.93l2.83 2.83" />
+                            <path d="M16.24 16.24l2.83 2.83" />
+                            <path d="M2 12h4" />
+                            <path d="M18 12h4" />
+                            <path d="M4.93 19.07l2.83-2.83" />
+                            <path d="M16.24 7.76l2.83-2.83" />
+                        </svg>
+                    </div>
+                    <h3>Building in Public</h3>
+                    <p>Actively shipping PM projects — from AI-powered app review analysers to RAG-based assistants —
+                        demonstrating product thinking through hands-on building.</p>
+                </div>
+            </div>
+            <div class="about-narrative glass-card reveal-up" style="--delay: 0.3s">
+                <blockquote>
+                    <p>"I believe the best PMs are those who've walked in the customer's shoes. My time in technical
+                        support gave me an unfair advantage - I don't assume what users want, I <em>know</em> because
+                        I've heard their frustrations firsthand."</p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">Career Journey</span>
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+            </div>
+            <div class="timeline">
+                <!-- Role 1: TSE II at Zuora -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <div class="company-logo glass-card-micro">Z</div>
+                                <div>
+                                    <h3>Technical Support Engineer - II</h3>
+                                    <p class="company-name">Zuora</p>
+                                </div>
+                            </div>
+                            <span class="timeline-date glass-card-micro">Nov 2023 – Present · 2 yrs 6 mos</span>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="achievements">
+                                <li>
+                                    <span class="achievement-icon">📊</span>
+                                    <span>Analyzed 2000+ customer support tickets across Billing, Subscriptions, and
+                                        Payment Gateways to surface recurring UX friction points — synthesized findings
+                                        into structured product feedback reports shared with the PM and engineering
+                                        team, contributing to confirmed bug fixes and feature enhancements</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">🚨</span>
+                                    <span>Served as the first-line liaison between customers and product/engineering
+                                        during P0/P1 incidents — triaged root causes, proposed workarounds, and
+                                        documented issue patterns to inform long-term product improvements, consistently
+                                        maintaining SLA adherence</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">🎯</span>
+                                    <span>Led on-call support for DAZN Boxing live events (high-stakes, real-time
+                                        environment) — proactively identified platform errors, coordinated with 3
+                                        cross-functional teams, and delivered real-time resolutions with zero event
+                                        disruptions</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">📉</span>
+                                    <span>Developed and owned an incident reduction strategy that decreased repeat
+                                        tickets by ~20% over 6 months by identifying root causes and driving systemic
+                                        fixes with the development team</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Order Management</span>
+                            <span class="tag">Zuora CPQ</span>
+                            <span class="tag">Workflow Applications</span>
+                            <span class="tag">Postman API</span>
+                            <span class="tag">APIs</span>
+                            <span class="tag">Payment Gateways</span>
+                            <span class="tag">Catalog Management</span>
+                            <span class="tag">Invoice Processing</span>
+                            <span class="tag">E-invoicing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2: TSE at Zuora -->
+                <div class="timeline-item reveal-left" style="--delay: 0.15s">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <div class="company-logo glass-card-micro">Z</div>
+                                <div>
+                                    <h3>Technical Support Engineer</h3>
+                                    <p class="company-name">Zuora</p>
+                                </div>
+                            </div>
+                            <span class="timeline-date glass-card-micro">Jul 2022 – Dec 2023 · 1 yr 6 mos</span>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="achievements">
+                                <li>
+                                    <span class="achievement-icon">💡</span>
+                                    <span>Product SME for Zuora OneID — partnered directly with Product Managers to map
+                                        customer use cases to product capabilities, contributed to feature definition
+                                        sessions, and served as the customer voice in product discussions</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">🧪</span>
+                                    <span>Collaborated with Product and Engineering teams on UAT for new features —
+                                        documented edge cases, identified gaps between intended and actual user
+                                        behavior, and provided structured feedback that shaped release decisions</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">📚</span>
+                                    <span>Built and maintained a KCS knowledge base of 30+ troubleshooting runbooks —
+                                        reduced average ticket resolution time and enabled the team to handle 25% more
+                                        volume without additional headcount</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">🔍</span>
+                                    <span>Used Kibana log analysis and Browser Network debugging to identify systemic
+                                        platform issues — escalated patterns to engineering with detailed reproduction
+                                        steps, accelerating root cause resolution from days to hours</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Zuora Billing</span>
+                            <span class="tag">Subscription Management</span>
+                            <span class="tag">CPQ Software</span>
+                            <span class="tag">Payment Systems</span>
+                            <span class="tag">Payment Gateways</span>
+                            <span class="tag">Charge Models</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 3: Salesforce Developer Intern at Cognizant -->
+                <div class="timeline-item reveal-left" style="--delay: 0.3s">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <div class="company-logo glass-card-micro"
+                                    style="background: linear-gradient(135deg, #1B67D0, #0D3B7A);">C</div>
+                                <div>
+                                    <h3>Salesforce Developer Intern</h3>
+                                    <p class="company-name">Cognizant</p>
+                                </div>
+                            </div>
+                            <span class="timeline-date glass-card-micro">Jan 2022 – Jul 2022 · 7 mos</span>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="achievements">
+                                <li>
+                                    <span class="achievement-icon">⚡</span>
+                                    <span>Built and customized Salesforce Lightning components using Apex and Lightning
+                                        Web Components (LWC) — gained hands-on experience translating business
+                                        requirements into functional software, a skill directly applicable to writing
+                                        precise PRDs and understanding engineering constraints</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">🤝</span>
+                                    <span>Collaborated with senior developers to implement business logic in Salesforce
+                                        applications — developed early intuition for scoping, feasibility assessment,
+                                        and stakeholder requirements</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Salesforce</span>
+                            <span class="tag">Apex</span>
+                            <span class="tag">LWC</span>
+                            <span class="tag">Lightning</span>
+                            <span class="tag">CRM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 4: PM Fellow at NextLeap -->
+                <div class="timeline-item reveal-left" style="--delay: 0.45s">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-company">
+                                <div class="company-logo glass-card-micro"
+                                    style="background: linear-gradient(135deg, #C41E3A, #8B1A1A);">N</div>
+                                <div>
+                                    <h3>PM Fellow</h3>
+                                    <p class="company-name">NextLeap</p>
+                                </div>
+                            </div>
+                            <span class="timeline-date glass-card-micro">PM Fellowship Program</span>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="achievements">
+                                <li>
+                                    <span class="achievement-icon">🎯</span>
+                                    <span>Intensive Product Management fellowship focused on real-world PM skills —
+                                        frameworks, case studies, metrics</span>
+                                </li>
+                                <li>
+                                    <span class="achievement-icon">📝</span>
+                                    <span>Completed end-to-end product teardowns, designed success metrics, and
+                                        practiced user-centric design thinking</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Product Frameworks</span>
+                            <span class="tag">User Research</span>
+                            <span class="tag">Metrics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">PM Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-desc">Hands-on projects demonstrating product thinking, AI/LLM fluency, and
+                    data-driven decision making.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal-up">
+                    <div class="project-badge">AI / LLM</div>
+                    <div class="project-icon-wrap">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </div>
+                    <h3>App Review Analyser</h3>
+                    <p>An LLM-powered tool that transforms raw App Store & Play Store user reviews into actionable
+                        product insights and automated weekly summaries.</p>
+                    <div class="project-highlights">
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            NLP-based sentiment analysis
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Automated insight extraction
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Weekly product summaries
+                        </span>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">LLM</span>
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">NLP</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal-up" style="--delay: 0.1s">
+                    <div class="project-badge">RAG / AI</div>
+                    <div class="project-icon-wrap">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23" />
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+                    <h3>Mutual Fund FAQ Assistant</h3>
+                    <p>A RAG-powered AI assistant that responds to factual mutual fund queries using HDFC AMC official
+                        documents as the knowledge base.</p>
+                    <div class="project-highlights">
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Retrieval-Augmented Generation
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Grounded in official sources
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Domain-specific accuracy
+                        </span>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">RAG</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">Vector DB</span>
+                        <span class="tag">FinTech</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal-up" style="--delay: 0.2s">
+                    <div class="project-badge">Case Study</div>
+                    <div class="project-icon-wrap">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                            <line x1="8" y1="11" x2="14" y2="11" />
+                            <line x1="11" y1="8" x2="11" y2="14" />
+                        </svg>
+                    </div>
+                    <h3>Relay.app Product Teardown</h3>
+                    <p>A comprehensive product case study analysing Business, Users, Experience, Insights, and Success
+                        Metrics using a structured PM framework.</p>
+                    <div class="project-highlights">
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Full BUEIS framework analysis
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Competitive landscape mapping
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Actionable recommendations
+                        </span>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Product Teardown</span>
+                        <span class="tag">PM Frameworks</span>
+                        <span class="tag">Metrics</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card reveal-up" style="--delay: 0.3s">
+                    <div class="project-badge">Data / SQL</div>
+                    <div class="project-icon-wrap">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                    </div>
+                    <h3>Player Performance Analytics</h3>
+                    <p>SQL-driven analytical project uncovering insights from player performance data, demonstrating
+                        data fluency for PM decision-making.</p>
+                    <div class="project-highlights">
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Complex SQL queries & CTEs
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Data-driven storytelling
+                        </span>
+                        <span class="highlight-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Actionable player insights
+                        </span>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">Capabilities</span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category glass-card reveal-up">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon" style="--cat-color: #F5C518;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3>Product Management</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Product Frameworks</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">User Research & Empathy</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Success Metrics & KPIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Product Discovery</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal-up" style="--delay: 0.1s">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon" style="--cat-color: #C41E3A;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+                            </svg>
+                        </div>
+                        <h3>AI & Technology</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Prompt Engineering</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">RAG Implementation</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">LLM Applications</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python & SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card reveal-up" style="--delay: 0.2s">
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon" style="--cat-color: #D4A017;">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <h3>Domain Expertise</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">SaaS & B2B</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">FinTech & Billing</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="93"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Customer Success</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="96"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Cross-functional Collaboration</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section cert-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">Credentials</span>
+                <h2 class="section-title">Certifications & <span class="gradient-text">Education</span></h2>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card glass-card reveal-up">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Zuora Billing Certified Administrator</h3>
+                    <p class="cert-issuer">Zuora</p>
+                    <span class="cert-date glass-card-micro">Jan 2023</span>
+                </div>
+                <div class="cert-card glass-card reveal-up" style="--delay: 0.1s">
+                    <div class="cert-icon">📦</div>
+                    <h3>Explore a Career in Product Management</h3>
+                    <p class="cert-issuer">LinkedIn Learning</p>
+                    <span class="cert-date glass-card-micro">Jan 2024</span>
+                </div>
+                <div class="cert-card glass-card reveal-up" style="--delay: 0.2s">
+                    <div class="cert-icon">💻</div>
+                    <h3>Introduction to Web Development</h3>
+                    <p class="cert-issuer">UC Davis / Coursera</p>
+                    <span class="cert-date glass-card-micro">Aug 2020</span>
+                </div>
+                <div class="cert-card glass-card reveal-up" style="--delay: 0.3s">
+                    <div class="cert-icon">🌱</div>
+                    <h3>Green Business Strategy</h3>
+                    <p class="cert-issuer">HKUST / Coursera</p>
+                    <span class="cert-date glass-card-micro">Jul 2020</span>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="education-row reveal-up" style="--delay: 0.4s">
+                <div class="edu-card glass-card">
+                    <div class="edu-icon">🎓</div>
+                    <div class="edu-content">
+                        <h3>Sri Venkateswara College of Engineering</h3>
+                        <p>Bachelor's Degree</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag glass-card-micro">Reach Out</span>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-desc">I'm actively looking for Product Management roles. Let's discuss how my unique
+                    blend of technical support experience and product thinking can add value to your team.</p>
+            </div>
+            <div class="contact-grid">
+                <a href="https://www.linkedin.com/in/srivenurajulu-g-232434178/" target="_blank"
+                    rel="noopener noreferrer" class="contact-card glass-card reveal-up" id="linkedin-link">
+                    <div class="contact-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me professionally</p>
+                </a>
+                <a href="mailto:srivenurajulu.g@gmail.com" class="contact-card glass-card reveal-up"
+                    style="--delay: 0.1s" id="email-link">
+                    <div class="contact-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>work.rajulu@gmail.com</p>
+                </a>
+                <a href="https://github.com/srivenurajulu" target="_blank" rel="noopener noreferrer" class="contact-card glass-card reveal-up" style="--delay: 0.2s" id="github-link">
+                    <div class="contact-icon-wrap">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>View my repositories</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p> Build by Sri</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/srivenurajulu-g-232434178/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
